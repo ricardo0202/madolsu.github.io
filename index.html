@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>IMC | Ricardo Maldonado</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <header>
+            <h1>Calculadora IMC</h1>
+            <p>Ricardo Maldonado</p>
+        </header>
+
+        <form id="imcForm">
+            <input type="number" id="peso" placeholder="Peso (kg)" required>
+            <input type="number" id="altura" placeholder="Altura (cm)" required>
+            <button type="submit">Calcular</button>
+        </form>
+
+        <section id="resultado" class="hidden">
+            <h2>Resultado</h2>
+            <p class="imc" id="imcValor">0</p>
+            <p class="categoria" id="imcCategoria"></p>
+            <p class="recomendacion" id="imcRecomendacion"></p>
+
+            <div class="barra">
+                <span id="indicador"></span>
+            </div>
+        </section>
+
+        <section class="historial">
+            <h3>Historial</h3>
+            <ul id="listaHistorial"></ul>
+            <button id="limpiarHistorial">Limpiar historial</button>
+        </section>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+.container {
+    width: 100%;
+    max-width: 420px;
+}
+
+.card {
+    background: #020617;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(56,189,248,.3);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header p {
+    color: #38bdf8;
+    font-size: 14px;
+}
+
+form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border: none;
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    background: #38bdf8;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.hidden {
+    display: none;
+}
+
+#resultado {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.imc {
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.categoria {
+    margin-top: 5px;
+    font-size: 18px;
+}
+
+.barra {
+    height: 10px;
+    background: #1e293b;
+    border-radius: 10px;
+    margin-top: 15px;
+    position: relative;
+}
+
+#indicador {
+    position: absolute;
+    height: 100%;
+    width: 0%;
+    background: #38bdf8;
+    border-radius: 10px;
+    transition: width .5s;
+}
+
+.historial {
+    margin-top: 20px;
+}
+
+.historial ul {
+    list-style: none;
+    padding: 0;
+}
+
+.historial li {
+    font-size: 14px;
+    padding: 4px 0;
+}
+
+.historial button {
+    margin-top: 10px;
+    width: 100%;
+    padding: 8px;
+    border-radius: 8px;
+    background: #ef4444;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+}
